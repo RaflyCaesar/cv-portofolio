@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CV &amp; Portofolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="lanskap.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body id="atas">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zm11-2h1"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="card" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="8" cy="10" r="2"/><path d="M5 16q3-5 6 0m3-6h4m-4 4h4"/></symbol>
+    <symbol id="history" viewBox="0 0 24 24"><path d="M3 5v5h5M3 10a9 9 0 1 1 1 7M12 7v6l3 2"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#atas" aria-label="Kembali ke atas">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" stroke="none" d="M13 1h5v4h3v4h3v4h-4v2h4v4h4v4h-5v2h6v4H3v-4h5v-2H3v-4h4v-4h4v-2H7V9h3V5h3zM13 28h5v4h-5z"/></svg>Portofolio
+      </a>
+      <nav aria-label="Bagian CV"><a href="#profil">Profil</a><a href="#riwayat">Riwayat</a><a href="#keahlian">Keahlian</a></nav>
+      <div class="actions">
+        <button id="tema" type="button" aria-label="Mode gelap" aria-pressed="false"><svg><use href="#moon"/></svg></button>
+        <button id="cetak" type="button" disabled><svg><use href="#print"/></svg>Cetak CV</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Aktifkan JavaScript untuk melihat CV.</noscript>
+    <p id="pesan" role="status">Memuat CV…</p>
+    <div id="cv" hidden>
+      <section id="profil">
+        <div>
+          <p id="tagline"></p>
+          <h1 id="nama"></h1>
+          <p id="tentang"></p>
+          <div class="kontak">
+            <span><svg aria-hidden="true"><use href="#card"/></svg><span id="nim"></span></span>
+            <a id="email"><svg aria-hidden="true"><use href="#mail"/></svg><span></span></a>
+          </div>
+        </div>
+        <canvas id="panorama" width="320" height="210" aria-hidden="true"></canvas>
+      </section>
+      <div class="columns">
+        <section id="riwayat">
+          <h2><svg aria-hidden="true"><use href="#history"/></svg>Riwayat</h2>
+          <div class="tools">
+            <div id="filter" role="group" aria-label="Filter riwayat"></div>
+            <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input id="cari" type="search" placeholder="Cari riwayat" aria-label="Cari riwayat"></label>
+          </div>
+          <div id="daftar"></div>
+          <p id="hasil" role="status"></p>
+        </section>
+        <section id="keahlian">
+          <h2><svg aria-hidden="true"><use href="#code"/></svg>Keahlian</h2>
+          <ul id="skill"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap"><span id="credit"></span><a href="#atas">Kembali ke atas ↑</a></footer>
+</body>
+</html>

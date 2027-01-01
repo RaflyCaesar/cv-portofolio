@@ -1,0 +1,65 @@
+{
+  "profil": {
+    "nama": "Muhamad Rafly Caesario",
+    "nim": "K3524079",
+    "tagline": "Pengembang Web & Aplikasi Mobile",
+    "email": "raflycaesario@student.uns.ac.id",
+    "tentang": "Saya mahasiswa Pendidikan Teknik Informatika dan Komputer di Universitas Sebelas Maret. Saya suka membuat aplikasi yang memudahkan kegiatan sehari-hari, dari meminjam buku hingga memantau antrean kampus."
+  },
+  "riwayat": [
+    {
+      "kategori": "Pendidikan",
+      "judul": "S1 Pendidikan Teknik Informatika dan Komputer",
+      "instansi": "Universitas Sebelas Maret",
+      "tahun_mulai": 2024,
+      "tahun_selesai": null,
+      "deskripsi": "Mempelajari pemrograman web, pengembangan aplikasi mobile, dan jaringan komputer melalui praktikum serta proyek tim."
+    },
+    {
+      "kategori": "Pengalaman",
+      "judul": "Pengembangan backend KicauScore",
+      "instansi": "Tim KicauScore",
+      "tahun_mulai": 2026,
+      "tahun_selesai": 2026,
+      "deskripsi": "Saya membuat logika untuk menggabungkan nilai dari beberapa juri dan menentukan pemenang saat skor seri. Setiap revisi tercatat, lalu sistem mengunci nilai setelah validasi.",
+      "teknologi": ["Laravel", "PHP", "SQLite"],
+      "tautan": "https://github.com/Ardmst/Kicau-Score/pull/4"
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "CampusQueue",
+      "instansi": "Tim 4 · Pemrograman Perangkat Bergerak",
+      "tahun_mulai": 2026,
+      "tahun_selesai": 2026,
+      "deskripsi": "Mahasiswa bisa memantau giliran dari ponsel. Saya mengembangkan estimasi waktu tunggu, memperbarui tampilan tiket, dan menulis pengujian untuk perhitungan estimasi.",
+      "teknologi": ["Flutter", "Dart", "Cloud Firestore"],
+      "tautan": "https://github.com/HAIKALRIZALDI29/UAS_PPB_Sistem-Antrean-Layanan-Kampus"
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "SiPerpus Surakarta",
+      "instansi": "Proyek perkuliahan · Universitas Sebelas Maret",
+      "tahun_mulai": 2026,
+      "tahun_selesai": 2026,
+      "deskripsi": "Saya membuat katalog buku dan alur peminjaman hingga pengembalian. Anggota dapat menelusuri koleksi, sedangkan petugas mengelola buku dan laporan.",
+      "teknologi": ["PHP", "MySQL", "JavaScript", "Tailwind CSS"]
+    },
+    {
+      "kategori": "Pengalaman",
+      "judul": "Praktikum jaringan komputer",
+      "instansi": "Universitas Sebelas Maret",
+      "tahun_mulai": 2026,
+      "tahun_selesai": 2026,
+      "deskripsi": "Saya merancang simulasi dua subnet dengan satu router dan dua switch di GNS3, menghitung pembagian alamat IP, dan mendokumentasikan konfigurasi jaringan.",
+      "teknologi": ["GNS3", "MikroTik"]
+    }
+  ],
+  "keahlian": [
+    { "nama": "HTML & CSS", "skor": 88 },
+    { "nama": "PHP & Laravel", "skor": 82 },
+    { "nama": "SQL", "skor": 80 },
+    { "nama": "Flutter & Dart", "skor": 78 },
+    { "nama": "JavaScript", "skor": 75 },
+    { "nama": "Python", "skor": 60 }
+  ]
+}
